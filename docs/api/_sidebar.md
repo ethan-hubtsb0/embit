@@ -3,7 +3,7 @@
 - [Overview](/README.md)
 - [Tutorial](/tutorial/README.md)
 - [API docs](/api/README.md)
-	- [ec](/api/ec.md)
+	- [ec](/api/ec/README.md)
 	- [bip39](/api/bip39.md)
 	- [bip32](/api/bip32.md)
 	- [descriptor](/api/descriptor/README.md)
